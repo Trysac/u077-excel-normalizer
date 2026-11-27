@@ -1,7 +1,6 @@
 # excel-normalizer
 
-[![PyPI version](https://img.shields.io/pypi/v/trysac-excel-normalizer)](https://pypi.org/project/trysac-excel-normalizer/)
-[![License: MIT](https://img.shields.io/pypi/l/trysac-excel-normalizer)](LICENSE)
+[![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 [![CI](https://github.com/Trysac/u077-excel-normalizer/actions/workflows/ci.yml/badge.svg)](https://github.com/Trysac/u077-excel-normalizer/actions/workflows/ci.yml)
 
 Normalize messy Excel sheets with multi-row headers and merged cells into clean tables, with zip-bomb limits and CSV injection escaping
@@ -12,10 +11,12 @@ Spreadsheets from finance, operations or clients arrive with title rows, two-row
 
 ## Install
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```sh
-pip install trysac-excel-normalizer
+pip install "git+https://github.com/Trysac/u077-excel-normalizer"
 # or
-uv add trysac-excel-normalizer
+uv add "git+https://github.com/Trysac/u077-excel-normalizer"
 ```
 
 Requires Python 3.10 or newer. Runtime dependencies: openpyxl (>=3.1,<4) and defusedxml (>=0.7,<1).
